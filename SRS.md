@@ -10,7 +10,7 @@
 
 The Universal Laboratory Barcode Tracking System is a lightweight Java-based application designed to simplify laboratory sample identification through barcode technology. It allows laboratory information to be encoded into barcode images and decoded later to retrieve the associated sample details.
 
-The project serves both as an educational software engineering exercise and as a starting point for future laboratory solutions that can be adapted for diagnostic laboratories, clinics, and healthcare facilities.
+The project serves both as an educational software engineering exercise and as a starting point for future laboratory solutions that can be adapted for diagnostic laboratories, clinics, and healthcare facilities..
 
 ---
 
