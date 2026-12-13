@@ -22,7 +22,7 @@ The current version focuses on the core barcode workflow and provides:-
 * Creation and storage of barcode images in PNG format
 * Decoding information from barcode images
 * Command-line interaction
-* A modular architecture that supports future expansion
+* A modular architecture that supports future expansion.
 
 Capabilities such as database integration, graphical user interfaces, authentication, reporting, and cloud services are planned for future releases.
 
